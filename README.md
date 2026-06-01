@@ -2,7 +2,7 @@
 
 # `> Nikhil Bindal`
 
-### Full-Stack & AI Infrastructure Engineer
+### Senior Full-Stack & AI Infrastructure Engineer
 
 `SF · 37.7749°N · 122.4194°W` &nbsp;·&nbsp; `STATUS: AVAILABLE` &nbsp;·&nbsp; `JARVIS · v4.7 · ONLINE`
 
@@ -17,11 +17,11 @@
 
 ## `> whoami`
 
-AI infrastructure engineer with **6+ years shipping production systems** at the intersection of LLMs, real-time voice, and distributed backends. I build agentic systems that survive contact with production — not demos. Currently architecting multi-agent platforms with persistent memory and sub-200ms voice pipelines.
+Senior engineer with **6+ years shipping production systems** across fintech, media, research, and early-stage startups — at the intersection of LLMs, real-time voice, and distributed backends. I build agentic systems that survive contact with production, and I'm precise about what the numbers mean: I'd rather defend a smaller claim on a whiteboard than oversell a bigger one.
 
-- 🛰️ &nbsp; **Currently** — AI Infrastructure Engineer @ Neurologica · multi-agent orchestration & memory architectures
-- 🔬 &nbsp; **Flagship build** — [Voice Document Intelligence Platform](https://github.com/NikhilOO7/voice-doc-intelligence) · real-time voice RAG, sub-50ms retrieval
-- 🎯 &nbsp; **Focus** — agentic systems · real-time voice AI · RAG at scale · event-driven backends
+- 🛰️ &nbsp; **Currently** — AI Infrastructure Engineer @ Neurologyca · multi-agent orchestration & persistent-memory architectures
+- 🔬 &nbsp; **Building** — geometric, low-LLM knowledge graphs · context-routed RAG · agentic recommendation systems
+- 🎯 &nbsp; **Focus** — agentic systems · real-time voice AI · RAG & knowledge graphs · event-driven backends
 - 📡 &nbsp; **Reach me** — [nikhil.bindal@outlook.com](mailto:nikhil.bindal@outlook.com) &nbsp;·&nbsp; [nikhilbindal.com](https://nikhilbindal.com)
 
 ---
@@ -34,15 +34,15 @@ AI infrastructure engineer with **6+ years shipping production systems** at the 
 
 **`FILE-001 · class::ALPHA`**
 
-### [Voice Document Intelligence](https://github.com/NikhilOO7/voice-doc-intelligence)
+### [Manifold](https://github.com/NikhilOO7/manifold-strata)
 
-Real-time voice-based document Q&A with a multi-agent RAG pipeline for semantic search across biomedical corpora.
+Geometric, **low-LLM** knowledge field over research papers — resolution & validation run in embedding/rule space, not an LLM call per step.
 
-**↑ 40%** retrieval relevance vs. naive RAG
-**< 50ms** retrieval latency
-**< 200ms** voice round-trip
+HippoRAG Personalized PageRank retrieval
+Hyperbolic (Poincaré) concept embeddings
+`PIPELINE_MODE=field|legacy` A/B benchmark
 
-`FastAPI` `LiveKit` `Qdrant` `CrewAI` `LlamaIndex` `GPT-4o`
+`TypeScript` `Hono` `Drizzle` `PostgreSQL` `React`
 
 </td>
 <td width="33%" valign="top">
@@ -51,26 +51,26 @@ Real-time voice-based document Q&A with a multi-agent RAG pipeline for semantic 
 
 ### [RecoMe](https://github.com/NikhilOO7/recome)
 
-Behavioral recommendation engine modeling cross-platform user preferences and interaction patterns for content discovery.
+Personal interest-graph & agentic recommendation engine modeling cross-platform signals into a typed graph.
 
-Hybrid ranking · collaborative + content-based + behavioral signals
-Sub-second feed personalization
+5 agents behind one Guardian gate · hard $0.10/user/day cost cap
+Prompt-injection-resistant scorer (LLM never writes the verdict)
 
-`Python` `FastAPI` `PostgreSQL` `Redis` `scikit-learn` `Pandas`
+`TypeScript` `Hono` `Neo4j` `Qdrant` `Prisma` `Stripe`
 
 </td>
 <td width="33%" valign="top">
 
 **`FILE-003 · class::ALPHA`**
 
-### [Gaussian Splatting KG](https://github.com/NikhilOO7/gaussian-splatting)
+### [Context-Bucket KG](https://github.com/NikhilOO7/gaussian-splatting)
 
-3-agent LLM pipeline (extractor → resolver → validator) ingesting academic papers into a structured knowledge graph.
+Turns any document into a knowledge graph, auto-routing it (append vs. create) to a context bucket via embedding similarity + LLM tie-breaker.
 
-**40+** chunked entities per paper
-**6 nodes · 6 edges** typed ontology
+LangGraph state machine · CrewAI extract→resolve→validate
+Per-bucket inferred ontology · GraphRAG · graceful degradation
 
-`Hono` `Drizzle ORM` `GPT-4o` `React Flow` `TypeScript`
+`FastAPI` `LangGraph` `CrewAI` `Neo4j` `PostgreSQL` `React`
 
 </td>
 </tr>
@@ -87,24 +87,27 @@ Sub-second feed personalization
 ## `> ./production_metrics`
 
 ```
-73%   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░  latency reduction · 6-agent orchestration  (36s → 9.5s)
-22K   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░  TPS sustained · exactly-once Kafka pipelines
-8.4M  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░  daily requests served · TOI+ subscription platform
-40%   ▓▓▓▓▓▓▓▓░░░░░░░░░░░░  retrieval relevance lift · multi-level semantic RAG
-15+   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░  specialized AI agents · production orchestration
+73%    ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░  AI latency cut · 6-agent DAG re-architecture     (36s → 9.5s)
+90%    ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░  decision latency cut · parallelized underwriting (8.7s → 890ms)
+8.4M   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░  daily requests · TOI+ platform (edge-offloaded origin)
+~22K   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░  events/sec · partitioned Kafka event tier (load-tested)
+~40%   ▓▓▓▓▓▓▓▓░░░░░░░░░░░░  retrieval relevance lift · hybrid RAG + rank fusion
+15+    ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░  specialized agents · production multi-agent orchestration
 ```
+
+> Numbers are designed to be defensible: the 22K is **event-tier throughput** (partitions × per-consumer rate) measured under load — distinct from the lower decision throughput — and disbursement is **effectively-once via idempotency**, not exactly-once across an external bank call.
 
 ---
 
 ## `> ./stack`
 
 ```
-AI / ML      ▸  Python · FastAPI · LangGraph · CrewAI · LlamaIndex · Qdrant · GPT-4o · Claude · Gemini Live
-Voice & RT   ▸  LiveKit · WebRTC · Deepgram · Cartesia · streaming STT/TTS
-Backend      ▸  Node.js · Express · NestJS · TypeScript · Spring Boot · Java · Python
-Data         ▸  PostgreSQL · Redis · MongoDB · Kafka · ClickHouse · Qdrant
+AI / ML      ▸  Python · FastAPI · LangGraph · CrewAI · LlamaIndex · RAG · embeddings · GPT-4o · Claude · Gemini
+Voice & RT   ▸  LiveKit · WebRTC · Deepgram · Cartesia · streaming STT/TTS · sub-200ms pipelines
+Backend      ▸  Node.js · Express · NestJS · TypeScript · Python · event-driven microservices
+Data         ▸  PostgreSQL (+pgvector) · Redis · Kafka · MongoDB · Neo4j · Qdrant
 Infra        ▸  Docker · Kubernetes · GCP Cloud Run · AWS · Terraform · Prometheus · Grafana
-Frontend     ▸  React · Next.js · TypeScript · TailwindCSS · D3.js
+Frontend     ▸  React · Next.js · TypeScript · TailwindCSS · D3.js · micro-frontends
 Workflow     ▸  Claude Code · Cursor · GitHub Copilot · AI-native engineering
 ```
 
