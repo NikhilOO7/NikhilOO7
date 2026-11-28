@@ -63,7 +63,7 @@ Prompt-injection-resistant scorer (LLM never writes the verdict)
 
 **`FILE-003 · class::ALPHA`**
 
-### [Context-Bucket KG](https://github.com/NikhilOO7/gaussian-splatting)
+### [Knowledge-Graph Application](https://github.com/NikhilOO7/knowledge-graph-application)
 
 Turns any document into a knowledge graph, auto-routing it (append vs. create) to a context bucket via embedding similarity + LLM tie-breaker.
 
